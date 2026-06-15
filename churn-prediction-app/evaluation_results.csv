@@ -1,0 +1,10 @@
+Model,Accuracy,Precision,Recall,F1-Score
+LR Direct,0.8447,0.4776,0.1391,0.2155
+RF Direct,0.8503,0.5175,0.3543,0.4206
+Voting Direct,0.8457,0.486,0.113,0.1834
+LR Preprocessing,0.8413,0.4474,0.1481,0.2226
+RF Preprocessing,0.8383,0.4601,0.3137,0.3731
+Voting Preprocessing,0.8434,0.4432,0.085,0.1426
+LR Tuned,0.8407,0.4392,0.1416,0.2142
+RF Tuned,0.8457,0.4983,0.9847,0.6618
+Voting Tuned,0.844,0.4726,0.1503,0.2281
